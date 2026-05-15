@@ -1,6 +1,6 @@
 # Industrix Todo App
 
-A full-stack todo list application built with Go, React (TypeScript), PostgreSQL, and Docker.
+A full-stack todo list application built with Go, React (TypeScript), and PostgreSQL.
 
 ---
 
@@ -8,40 +8,19 @@ A full-stack todo list application built with Go, React (TypeScript), PostgreSQL
 
 | Layer     | Technology                              |
 |-----------|-----------------------------------------|
-| Backend   | Go 1.21, Gin, GORM                      |
-| Database  | PostgreSQL 16                           |
+| Backend   | Go 1.25, Gin, GORM                      |
+| Database  | PostgreSQL 17                           |
 | Frontend  | React 18, TypeScript, Ant Design, Vite  |
-| Container | Docker, Docker Compose                  |
+| Container | Docker, Docker Compose (optional)       |
 
 ---
 
-## Quick Start (Docker — Recommended)
-
-**Prerequisites:** Docker & Docker Compose installed.
-
-```bash
-# 1. Clone the repository
-git clone <your-repo-url>
-cd industrix-todo
-
-# 2. Start all services (DB + Backend + Frontend)
-docker-compose up --build
-
-# 3. Open the app
-open http://localhost:3000
-# API available at http://localhost:8080
-```
-
-That's it. Docker handles the database, migrations, and seeding automatically.
-
----
-
-## Local Development (Without Docker)
+## Quick Start (Local Development)
 
 ### Prerequisites
-- Go 1.21+
-- Node.js 20+
-- PostgreSQL 16 running locally
+- Go 1.25+
+- Node.js 24+
+- PostgreSQL 17 running locally
 
 ### Backend Setup
 
@@ -78,6 +57,25 @@ npm run dev
 ```bash
 cd backend
 go test ./tests/... -v
+```
+
+---
+
+## Quick Start (Docker — Optional)
+
+**Prerequisites:** Docker & Docker Compose installed.
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/rulifcode/industrix-todo.git
+cd industrix-todo
+
+# 2. Start all services (DB + Backend + Frontend)
+docker compose up --build
+
+# 3. Open the app
+# http://localhost:3000
+# API available at http://localhost:8080
 ```
 
 ---
